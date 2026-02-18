@@ -1,0 +1,1001 @@
+title,description,category,priority
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Slow loading time on Settings,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Unauthorized access to Login,I can access the Home page without being logged in.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Unauthorized access to Dashboard,I can access the Dashboard page without being logged in.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Slow loading time on Dashboard,The Login page takes more than 10 seconds to load.,Performance,Medium
+Image not displaying on Dashboard,The hero image on the Profile is broken.,UI,Low
+Typo in Profile header,There is a spelling mistake in the header of the Login page.,UI,Low
+Typo in Home header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Button not working on Dashboard page,"When I click the Upload button on the Home page, nothing happens.",UI,High
+Typo in Profile header,There is a spelling mistake in the header of the Home page.,UI,Low
+API returns 500 error on /api/v1/search,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Image not displaying on Profile,The hero image on the Login is broken.,UI,Low
+Memory leak in Submit,The Navigation seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Login,The hero image on the Home is broken.,UI,Low
+Typo in Dashboard header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Unauthorized access to Profile,I can access the Login page without being logged in.,Security,Critical
+Unauthorized access to Home,I can access the Profile page without being logged in.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Image not displaying on Dashboard,The hero image on the Profile is broken.,UI,Low
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Image not displaying on Login,The hero image on the Login is broken.,UI,Low
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Unauthorized access to Home,I can access the Settings page without being logged in.,Security,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Slow loading time on Login,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+Button not working on Home page,"When I click the Submit button on the Settings page, nothing happens.",UI,High
+App crashes when updating profile,The application crashes immediately when I try to logging out.,Backend,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Unauthorized access to Settings,I can access the Login page without being logged in.,Security,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+API returns 500 error on /api/v1/auth,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Slow loading time on Settings,The Home page takes more than 10 seconds to load.,Performance,Medium
+Image not displaying on Home,The hero image on the Settings is broken.,UI,Low
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+App crashes when navigating to dashboard,The application crashes immediately when I try to saving a file.,Backend,Critical
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Typo in Profile header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Typo in Profile header,There is a spelling mistake in the header of the Login page.,UI,Low
+Typo in Home header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Image not displaying on Home,The hero image on the Login is broken.,UI,Low
+Typo in Settings header,There is a spelling mistake in the header of the Home page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Slow loading time on Profile,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Navigation,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Login,The hero image on the Settings is broken.,UI,Low
+Memory leak in Upload,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Slow loading time on Home,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+App crashes when saving a file,The application crashes immediately when I try to logging out.,Backend,Critical
+API returns 500 error on /api/v1/search,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Image not displaying on Settings,The hero image on the Settings is broken.,UI,Low
+App crashes when logging out,The application crashes immediately when I try to logging out.,Backend,Critical
+Slow loading time on Settings,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Memory leak in Submit,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Image not displaying on Login,The hero image on the Profile is broken.,UI,Low
+Unauthorized access to Dashboard,I can access the Profile page without being logged in.,Security,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Image not displaying on Settings,The hero image on the Dashboard is broken.,UI,Low
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Unauthorized access to Settings,I can access the Dashboard page without being logged in.,Security,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Typo in Dashboard header,There is a spelling mistake in the header of the Profile page.,UI,Low
+App crashes when navigating to dashboard,The application crashes immediately when I try to updating profile.,Backend,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Slow loading time on Profile,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+API returns 500 error on /api/v1/users,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Home page,"When I click the Submit button on the Home page, nothing happens.",UI,High
+App crashes when logging out,The application crashes immediately when I try to logging out.,Backend,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Slow loading time on Profile,The Settings page takes more than 10 seconds to load.,Performance,Medium
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Button not working on Profile page,"When I click the Upload button on the Dashboard page, nothing happens.",UI,High
+Memory leak in Cancel,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Button not working on Home page,"When I click the Upload button on the Profile page, nothing happens.",UI,High
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Typo in Login header,There is a spelling mistake in the header of the Login page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+App crashes when updating profile,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Memory leak in Download,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Unauthorized access to Profile,I can access the Home page without being logged in.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Typo in Dashboard header,There is a spelling mistake in the header of the Home page.,UI,Low
+API returns 500 error on /api/v1/search,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Slow loading time on Home,The Login page takes more than 10 seconds to load.,Performance,Medium
+Button not working on Dashboard page,"When I click the Navigation button on the Settings page, nothing happens.",UI,High
+Slow loading time on Login,The Home page takes more than 10 seconds to load.,Performance,Medium
+App crashes when navigating to dashboard,The application crashes immediately when I try to logging out.,Backend,Critical
+API returns 500 error on /api/v1/search,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+App crashes when navigating to dashboard,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Memory leak in Download,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Button not working on Home page,"When I click the Download button on the Home page, nothing happens.",UI,High
+Memory leak in Navigation,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+App crashes when navigating to dashboard,The application crashes immediately when I try to saving a file.,Backend,Critical
+Typo in Home header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Slow loading time on Dashboard,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+App crashes when saving a file,The application crashes immediately when I try to saving a file.,Backend,Critical
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Button not working on Home page,"When I click the Upload button on the Dashboard page, nothing happens.",UI,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+App crashes when logging out,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Slow loading time on Dashboard,The Profile page takes more than 10 seconds to load.,Performance,Medium
+API returns 500 error on /api/v1/auth,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Typo in Profile header,There is a spelling mistake in the header of the Home page.,UI,Low
+Unauthorized access to Login,I can access the Profile page without being logged in.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+App crashes when logging out,The application crashes immediately when I try to saving a file.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+API returns 500 error on /api/v1/users,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+App crashes when saving a file,The application crashes immediately when I try to logging out.,Backend,Critical
+Unauthorized access to Login,I can access the Home page without being logged in.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+API returns 500 error on /api/v1/orders,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Unauthorized access to Dashboard,I can access the Profile page without being logged in.,Security,Critical
+Memory leak in Download,The Submit seems to be consuming increasing amounts of memory over time.,Performance,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Home page,"When I click the Cancel button on the Dashboard page, nothing happens.",UI,High
+Slow loading time on Home,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+App crashes when logging out,The application crashes immediately when I try to saving a file.,Backend,Critical
+Memory leak in Upload,The Navigation seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Settings,The hero image on the Dashboard is broken.,UI,Low
+Slow loading time on Login,The Login page takes more than 10 seconds to load.,Performance,Medium
+Typo in Dashboard header,There is a spelling mistake in the header of the Home page.,UI,Low
+Typo in Dashboard header,There is a spelling mistake in the header of the Profile page.,UI,Low
+App crashes when updating profile,The application crashes immediately when I try to saving a file.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Typo in Login header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Button not working on Dashboard page,"When I click the Download button on the Profile page, nothing happens.",UI,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+API returns 500 error on /api/v1/search,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Button not working on Home page,"When I click the Submit button on the Home page, nothing happens.",UI,High
+Button not working on Profile page,"When I click the Cancel button on the Settings page, nothing happens.",UI,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Slow loading time on Dashboard,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Unauthorized access to Home,I can access the Home page without being logged in.,Security,Critical
+Typo in Settings header,There is a spelling mistake in the header of the Profile page.,UI,Low
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Memory leak in Cancel,The Submit seems to be consuming increasing amounts of memory over time.,Performance,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Memory leak in Download,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+API returns 500 error on /api/v1/auth,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Button not working on Home page,"When I click the Submit button on the Dashboard page, nothing happens.",UI,High
+API returns 500 error on /api/v1/auth,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Image not displaying on Dashboard,The hero image on the Login is broken.,UI,Low
+Slow loading time on Profile,The Login page takes more than 10 seconds to load.,Performance,Medium
+Unauthorized access to Login,I can access the Dashboard page without being logged in.,Security,Critical
+Button not working on Profile page,"When I click the Download button on the Settings page, nothing happens.",UI,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Slow loading time on Settings,The Settings page takes more than 10 seconds to load.,Performance,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+App crashes when updating profile,The application crashes immediately when I try to logging out.,Backend,Critical
+Typo in Dashboard header,There is a spelling mistake in the header of the Login page.,UI,Low
+Memory leak in Download,The Navigation seems to be consuming increasing amounts of memory over time.,Performance,High
+Typo in Settings header,There is a spelling mistake in the header of the Login page.,UI,Low
+Button not working on Dashboard page,"When I click the Cancel button on the Profile page, nothing happens.",UI,High
+Memory leak in Upload,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Unauthorized access to Profile,I can access the Dashboard page without being logged in.,Security,Critical
+Image not displaying on Profile,The hero image on the Settings is broken.,UI,Low
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Image not displaying on Settings,The hero image on the Login is broken.,UI,Low
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Image not displaying on Settings,The hero image on the Profile is broken.,UI,Low
+Typo in Home header,There is a spelling mistake in the header of the Home page.,UI,Low
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+App crashes when navigating to dashboard,The application crashes immediately when I try to updating profile.,Backend,Critical
+Unauthorized access to Login,I can access the Dashboard page without being logged in.,Security,Critical
+Slow loading time on Login,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+Button not working on Profile page,"When I click the Submit button on the Settings page, nothing happens.",UI,High
+Image not displaying on Login,The hero image on the Login is broken.,UI,Low
+API returns 500 error on /api/v1/users,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Slow loading time on Profile,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Memory leak in Upload,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+API returns 500 error on /api/v1/auth,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+App crashes when updating profile,The application crashes immediately when I try to logging out.,Backend,Critical
+Slow loading time on Home,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+API returns 500 error on /api/v1/search,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Image not displaying on Home,The hero image on the Dashboard is broken.,UI,Low
+API returns 500 error on /api/v1/orders,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Typo in Profile header,There is a spelling mistake in the header of the Home page.,UI,Low
+Button not working on Dashboard page,"When I click the Submit button on the Profile page, nothing happens.",UI,High
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Button not working on Dashboard page,"When I click the Upload button on the Profile page, nothing happens.",UI,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Settings page,"When I click the Upload button on the Settings page, nothing happens.",UI,High
+Slow loading time on Login,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Image not displaying on Login,The hero image on the Profile is broken.,UI,Low
+Unauthorized access to Home,I can access the Login page without being logged in.,Security,Critical
+Image not displaying on Login,The hero image on the Login is broken.,UI,Low
+Image not displaying on Dashboard,The hero image on the Home is broken.,UI,Low
+Typo in Settings header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Memory leak in Download,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Slow loading time on Dashboard,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Slow loading time on Login,The Home page takes more than 10 seconds to load.,Performance,Medium
+Image not displaying on Settings,The hero image on the Settings is broken.,UI,Low
+Image not displaying on Settings,The hero image on the Login is broken.,UI,Low
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+App crashes when saving a file,The application crashes immediately when I try to logging out.,Backend,Critical
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Typo in Home header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Image not displaying on Profile,The hero image on the Dashboard is broken.,UI,Low
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Typo in Home header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Unauthorized access to Dashboard,I can access the Login page without being logged in.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Slow loading time on Dashboard,The Home page takes more than 10 seconds to load.,Performance,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Memory leak in Submit,The Submit seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Login,The hero image on the Profile is broken.,UI,Low
+API returns 500 error on /api/v1/orders,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+API returns 500 error on /api/v1/search,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Memory leak in Upload,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Button not working on Profile page,"When I click the Cancel button on the Settings page, nothing happens.",UI,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Slow loading time on Login,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Button not working on Settings page,"When I click the Cancel button on the Profile page, nothing happens.",UI,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Navigation,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+API returns 500 error on /api/v1/orders,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Memory leak in Cancel,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+API returns 500 error on /api/v1/users,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Home page,"When I click the Download button on the Profile page, nothing happens.",UI,High
+Unauthorized access to Settings,I can access the Login page without being logged in.,Security,Critical
+Unauthorized access to Home,I can access the Settings page without being logged in.,Security,Critical
+App crashes when navigating to dashboard,The application crashes immediately when I try to saving a file.,Backend,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Unauthorized access to Profile,I can access the Login page without being logged in.,Security,Critical
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+App crashes when updating profile,The application crashes immediately when I try to logging out.,Backend,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Slow loading time on Dashboard,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Typo in Profile header,There is a spelling mistake in the header of the Home page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Slow loading time on Settings,The Settings page takes more than 10 seconds to load.,Performance,Medium
+API returns 500 error on /api/v1/users,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Memory leak in Navigation,The Submit seems to be consuming increasing amounts of memory over time.,Performance,High
+Typo in Settings header,There is a spelling mistake in the header of the Settings page.,UI,Low
+App crashes when updating profile,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Image not displaying on Home,The hero image on the Login is broken.,UI,Low
+Button not working on Dashboard page,"When I click the Upload button on the Home page, nothing happens.",UI,High
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+API returns 500 error on /api/v1/auth,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Button not working on Login page,"When I click the Download button on the Dashboard page, nothing happens.",UI,High
+Button not working on Settings page,"When I click the Navigation button on the Home page, nothing happens.",UI,High
+Button not working on Profile page,"When I click the Navigation button on the Login page, nothing happens.",UI,High
+Typo in Login header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+API returns 500 error on /api/v1/search,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Home page,"When I click the Download button on the Login page, nothing happens.",UI,High
+Button not working on Home page,"When I click the Upload button on the Dashboard page, nothing happens.",UI,High
+Memory leak in Download,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Unauthorized access to Dashboard,I can access the Profile page without being logged in.,Security,Critical
+Slow loading time on Login,The Login page takes more than 10 seconds to load.,Performance,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Profile page,"When I click the Navigation button on the Settings page, nothing happens.",UI,High
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Typo in Dashboard header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Slow loading time on Home,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+Slow loading time on Home,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Typo in Settings header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Slow loading time on Profile,The Home page takes more than 10 seconds to load.,Performance,Medium
+Memory leak in Upload,The Navigation seems to be consuming increasing amounts of memory over time.,Performance,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Typo in Home header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Typo in Settings header,There is a spelling mistake in the header of the Login page.,UI,Low
+App crashes when updating profile,The application crashes immediately when I try to logging out.,Backend,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Button not working on Login page,"When I click the Navigation button on the Profile page, nothing happens.",UI,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Slow loading time on Home,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Typo in Profile header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Download,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+App crashes when logging out,The application crashes immediately when I try to updating profile.,Backend,Critical
+Typo in Dashboard header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Slow loading time on Settings,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Slow loading time on Profile,The Home page takes more than 10 seconds to load.,Performance,Medium
+Unauthorized access to Profile,I can access the Profile page without being logged in.,Security,Critical
+API returns 500 error on /api/v1/search,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+API returns 500 error on /api/v1/users,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+API returns 500 error on /api/v1/orders,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Typo in Dashboard header,There is a spelling mistake in the header of the Home page.,UI,Low
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Slow loading time on Login,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Typo in Login header,There is a spelling mistake in the header of the Home page.,UI,Low
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Slow loading time on Dashboard,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Typo in Settings header,There is a spelling mistake in the header of the Home page.,UI,Low
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+API returns 500 error on /api/v1/search,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+App crashes when logging out,The application crashes immediately when I try to updating profile.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Memory leak in Navigation,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Button not working on Settings page,"When I click the Cancel button on the Home page, nothing happens.",UI,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Slow loading time on Login,The Login page takes more than 10 seconds to load.,Performance,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Slow loading time on Dashboard,The Login page takes more than 10 seconds to load.,Performance,Medium
+Memory leak in Submit,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+API returns 500 error on /api/v1/auth,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+API returns 500 error on /api/v1/users,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Image not displaying on Dashboard,The hero image on the Login is broken.,UI,Low
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Slow loading time on Login,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Memory leak in Navigation,The Submit seems to be consuming increasing amounts of memory over time.,Performance,High
+Unauthorized access to Settings,I can access the Home page without being logged in.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Image not displaying on Home,The hero image on the Dashboard is broken.,UI,Low
+Unauthorized access to Dashboard,I can access the Settings page without being logged in.,Security,Critical
+Typo in Home header,There is a spelling mistake in the header of the Home page.,UI,Low
+API returns 500 error on /api/v1/search,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Slow loading time on Home,The Login page takes more than 10 seconds to load.,Performance,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Memory leak in Upload,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Button not working on Login page,"When I click the Upload button on the Dashboard page, nothing happens.",UI,High
+Unauthorized access to Login,I can access the Settings page without being logged in.,Security,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Button not working on Home page,"When I click the Submit button on the Login page, nothing happens.",UI,High
+Slow loading time on Settings,The Login page takes more than 10 seconds to load.,Performance,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Unauthorized access to Login,I can access the Login page without being logged in.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Slow loading time on Home,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Typo in Profile header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+API returns 500 error on /api/v1/auth,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Memory leak in Upload,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Button not working on Home page,"When I click the Upload button on the Login page, nothing happens.",UI,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Image not displaying on Dashboard,The hero image on the Home is broken.,UI,Low
+Slow loading time on Dashboard,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+Typo in Settings header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Button not working on Login page,"When I click the Navigation button on the Dashboard page, nothing happens.",UI,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+API returns 500 error on /api/v1/auth,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Typo in Home header,There is a spelling mistake in the header of the Settings page.,UI,Low
+API returns 500 error on /api/v1/auth,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Typo in Login header,There is a spelling mistake in the header of the Login page.,UI,Low
+Unauthorized access to Home,I can access the Dashboard page without being logged in.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Slow loading time on Profile,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+API returns 500 error on /api/v1/search,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Memory leak in Download,The Submit seems to be consuming increasing amounts of memory over time.,Performance,High
+Memory leak in Upload,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Memory leak in Cancel,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Typo in Dashboard header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Slow loading time on Profile,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+API returns 500 error on /api/v1/auth,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Memory leak in Download,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+App crashes when navigating to dashboard,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Typo in Home header,There is a spelling mistake in the header of the Login page.,UI,Low
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+App crashes when navigating to dashboard,The application crashes immediately when I try to saving a file.,Backend,Critical
+Memory leak in Upload,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Settings,The hero image on the Profile is broken.,UI,Low
+Button not working on Home page,"When I click the Upload button on the Dashboard page, nothing happens.",UI,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Image not displaying on Login,The hero image on the Settings is broken.,UI,Low
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Unauthorized access to Dashboard,I can access the Profile page without being logged in.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Button not working on Login page,"When I click the Submit button on the Settings page, nothing happens.",UI,High
+API returns 500 error on /api/v1/users,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Slow loading time on Settings,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Image not displaying on Settings,The hero image on the Login is broken.,UI,Low
+API returns 500 error on /api/v1/orders,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Unauthorized access to Settings,I can access the Login page without being logged in.,Security,Critical
+Button not working on Profile page,"When I click the Download button on the Settings page, nothing happens.",UI,High
+App crashes when saving a file,The application crashes immediately when I try to saving a file.,Backend,Critical
+Button not working on Dashboard page,"When I click the Navigation button on the Home page, nothing happens.",UI,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Image not displaying on Login,The hero image on the Profile is broken.,UI,Low
+Button not working on Login page,"When I click the Cancel button on the Login page, nothing happens.",UI,High
+Memory leak in Upload,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Slow loading time on Login,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Button not working on Login page,"When I click the Navigation button on the Dashboard page, nothing happens.",UI,High
+Memory leak in Cancel,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+App crashes when logging out,The application crashes immediately when I try to saving a file.,Backend,Critical
+Unauthorized access to Login,I can access the Settings page without being logged in.,Security,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+API returns 500 error on /api/v1/users,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Image not displaying on Home,The hero image on the Profile is broken.,UI,Low
+API returns 500 error on /api/v1/auth,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Unauthorized access to Dashboard,I can access the Login page without being logged in.,Security,Critical
+Image not displaying on Dashboard,The hero image on the Profile is broken.,UI,Low
+Image not displaying on Profile,The hero image on the Home is broken.,UI,Low
+Memory leak in Cancel,The Submit seems to be consuming increasing amounts of memory over time.,Performance,High
+Unauthorized access to Settings,I can access the Home page without being logged in.,Security,Critical
+Memory leak in Navigation,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Dashboard,The hero image on the Home is broken.,UI,Low
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Memory leak in Cancel,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Home,The hero image on the Dashboard is broken.,UI,Low
+Unauthorized access to Profile,I can access the Profile page without being logged in.,Security,Critical
+App crashes when navigating to dashboard,The application crashes immediately when I try to updating profile.,Backend,Critical
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+App crashes when logging out,The application crashes immediately when I try to saving a file.,Backend,Critical
+App crashes when logging out,The application crashes immediately when I try to logging out.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Typo in Profile header,There is a spelling mistake in the header of the Home page.,UI,Low
+App crashes when saving a file,The application crashes immediately when I try to logging out.,Backend,Critical
+Unauthorized access to Login,I can access the Home page without being logged in.,Security,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Button not working on Home page,"When I click the Cancel button on the Login page, nothing happens.",UI,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Unauthorized access to Settings,I can access the Dashboard page without being logged in.,Security,Critical
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Button not working on Settings page,"When I click the Download button on the Settings page, nothing happens.",UI,High
+Slow loading time on Profile,The Login page takes more than 10 seconds to load.,Performance,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Typo in Login header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Submit,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+API returns 500 error on /api/v1/auth,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+App crashes when navigating to dashboard,The application crashes immediately when I try to updating profile.,Backend,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Slow loading time on Login,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+App crashes when saving a file,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Memory leak in Cancel,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Unauthorized access to Dashboard,I can access the Profile page without being logged in.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+API returns 500 error on /api/v1/users,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Typo in Home header,There is a spelling mistake in the header of the Login page.,UI,Low
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Memory leak in Download,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Unauthorized access to Dashboard,I can access the Login page without being logged in.,Security,Critical
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Memory leak in Upload,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Typo in Dashboard header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+App crashes when updating profile,The application crashes immediately when I try to saving a file.,Backend,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+API returns 500 error on /api/v1/users,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Unauthorized access to Login,I can access the Dashboard page without being logged in.,Security,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Profile page,"When I click the Cancel button on the Login page, nothing happens.",UI,High
+API returns 500 error on /api/v1/orders,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Button not working on Home page,"When I click the Download button on the Home page, nothing happens.",UI,High
+Typo in Home header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Typo in Login header,There is a spelling mistake in the header of the Login page.,UI,Low
+Memory leak in Upload,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Unauthorized access to Login,I can access the Settings page without being logged in.,Security,Critical
+Button not working on Login page,"When I click the Submit button on the Settings page, nothing happens.",UI,High
+App crashes when updating profile,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+API returns 500 error on /api/v1/auth,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Unauthorized access to Settings,I can access the Settings page without being logged in.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Image not displaying on Dashboard,The hero image on the Login is broken.,UI,Low
+Typo in Dashboard header,There is a spelling mistake in the header of the Home page.,UI,Low
+App crashes when updating profile,The application crashes immediately when I try to updating profile.,Backend,Critical
+App crashes when updating profile,The application crashes immediately when I try to updating profile.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Typo in Login header,There is a spelling mistake in the header of the Home page.,UI,Low
+Image not displaying on Settings,The hero image on the Login is broken.,UI,Low
+Unauthorized access to Home,I can access the Login page without being logged in.,Security,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Image not displaying on Dashboard,The hero image on the Login is broken.,UI,Low
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+API returns 500 error on /api/v1/search,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+App crashes when saving a file,The application crashes immediately when I try to updating profile.,Backend,Critical
+App crashes when navigating to dashboard,The application crashes immediately when I try to saving a file.,Backend,Critical
+Memory leak in Navigation,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Button not working on Settings page,"When I click the Download button on the Home page, nothing happens.",UI,High
+Image not displaying on Home,The hero image on the Home is broken.,UI,Low
+API returns 500 error on /api/v1/orders,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Button not working on Home page,"When I click the Upload button on the Home page, nothing happens.",UI,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+API returns 500 error on /api/v1/orders,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Slow loading time on Settings,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Image not displaying on Profile,The hero image on the Login is broken.,UI,Low
+Image not displaying on Home,The hero image on the Home is broken.,UI,Low
+API returns 500 error on /api/v1/auth,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Slow loading time on Dashboard,The Settings page takes more than 10 seconds to load.,Performance,Medium
+App crashes when saving a file,The application crashes immediately when I try to updating profile.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Typo in Dashboard header,There is a spelling mistake in the header of the Login page.,UI,Low
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Typo in Dashboard header,There is a spelling mistake in the header of the Settings page.,UI,Low
+API returns 500 error on /api/v1/users,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+API returns 500 error on /api/v1/search,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Typo in Dashboard header,There is a spelling mistake in the header of the Login page.,UI,Low
+Image not displaying on Home,The hero image on the Settings is broken.,UI,Low
+Typo in Profile header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Image not displaying on Settings,The hero image on the Settings is broken.,UI,Low
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+API returns 500 error on /api/v1/auth,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Button not working on Home page,"When I click the Upload button on the Dashboard page, nothing happens.",UI,High
+Slow loading time on Login,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Typo in Profile header,There is a spelling mistake in the header of the Login page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Button not working on Profile page,"When I click the Navigation button on the Settings page, nothing happens.",UI,High
+API returns 500 error on /api/v1/search,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Button not working on Dashboard page,"When I click the Download button on the Settings page, nothing happens.",UI,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Settings page,"When I click the Cancel button on the Profile page, nothing happens.",UI,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Download,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Image not displaying on Profile,The hero image on the Home is broken.,UI,Low
+Typo in Login header,There is a spelling mistake in the header of the Settings page.,UI,Low
+API returns 500 error on /api/v1/auth,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Button not working on Profile page,"When I click the Cancel button on the Home page, nothing happens.",UI,High
+Typo in Profile header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Unauthorized access to Dashboard,I can access the Settings page without being logged in.,Security,Critical
+Image not displaying on Profile,The hero image on the Dashboard is broken.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Dashboard page,"When I click the Navigation button on the Dashboard page, nothing happens.",UI,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Button not working on Dashboard page,"When I click the Upload button on the Login page, nothing happens.",UI,High
+API returns 500 error on /api/v1/orders,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+App crashes when saving a file,The application crashes immediately when I try to logging out.,Backend,Critical
+Image not displaying on Home,The hero image on the Profile is broken.,UI,Low
+Typo in Home header,There is a spelling mistake in the header of the Login page.,UI,Low
+Image not displaying on Login,The hero image on the Settings is broken.,UI,Low
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Unauthorized access to Login,I can access the Dashboard page without being logged in.,Security,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Slow loading time on Login,The Settings page takes more than 10 seconds to load.,Performance,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Unauthorized access to Login,I can access the Settings page without being logged in.,Security,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Typo in Home header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Memory leak in Upload,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Typo in Profile header,There is a spelling mistake in the header of the Home page.,UI,Low
+Slow loading time on Profile,The Login page takes more than 10 seconds to load.,Performance,Medium
+Memory leak in Upload,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Memory leak in Cancel,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+App crashes when updating profile,The application crashes immediately when I try to saving a file.,Backend,Critical
+Image not displaying on Login,The hero image on the Home is broken.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Typo in Settings header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Button not working on Profile page,"When I click the Cancel button on the Dashboard page, nothing happens.",UI,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Typo in Dashboard header,There is a spelling mistake in the header of the Login page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+App crashes when updating profile,The application crashes immediately when I try to updating profile.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Download,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+API returns 500 error on /api/v1/auth,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Button not working on Dashboard page,"When I click the Navigation button on the Login page, nothing happens.",UI,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+API returns 500 error on /api/v1/auth,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Typo in Settings header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Typo in Profile header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Typo in Settings header,There is a spelling mistake in the header of the Home page.,UI,Low
+App crashes when updating profile,The application crashes immediately when I try to updating profile.,Backend,Critical
+Unauthorized access to Home,I can access the Login page without being logged in.,Security,Critical
+API returns 500 error on /api/v1/users,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Slow loading time on Profile,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Unauthorized access to Dashboard,I can access the Dashboard page without being logged in.,Security,Critical
+Unauthorized access to Settings,I can access the Home page without being logged in.,Security,Critical
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Typo in Settings header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Typo in Home header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Slow loading time on Dashboard,The Dashboard page takes more than 10 seconds to load.,Performance,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Unauthorized access to Login,I can access the Profile page without being logged in.,Security,Critical
+Typo in Settings header,There is a spelling mistake in the header of the Home page.,UI,Low
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Image not displaying on Dashboard,The hero image on the Home is broken.,UI,Low
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Typo in Home header,There is a spelling mistake in the header of the Login page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+API returns 500 error on /api/v1/auth,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Unauthorized access to Home,I can access the Dashboard page without being logged in.,Security,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Button not working on Profile page,"When I click the Download button on the Profile page, nothing happens.",UI,High
+App crashes when logging out,The application crashes immediately when I try to updating profile.,Backend,Critical
+Memory leak in Download,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Login,The hero image on the Dashboard is broken.,UI,Low
+Unauthorized access to Login,I can access the Profile page without being logged in.,Security,Critical
+App crashes when navigating to dashboard,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Memory leak in Navigation,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Memory leak in Navigation,The Navigation seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Settings,The hero image on the Dashboard is broken.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+API returns 500 error on /api/v1/auth,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Slow loading time on Login,The Home page takes more than 10 seconds to load.,Performance,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Image not displaying on Dashboard,The hero image on the Dashboard is broken.,UI,Low
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Image not displaying on Profile,The hero image on the Home is broken.,UI,Low
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Download,The Navigation seems to be consuming increasing amounts of memory over time.,Performance,High
+Image not displaying on Settings,The hero image on the Login is broken.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Typo in Dashboard header,There is a spelling mistake in the header of the Login page.,UI,Low
+Unauthorized access to Home,I can access the Dashboard page without being logged in.,Security,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+API returns 500 error on /api/v1/orders,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Typo in Home header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Button not working on Profile page,"When I click the Upload button on the Settings page, nothing happens.",UI,High
+API returns 500 error on /api/v1/orders,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Slow loading time on Dashboard,The Login page takes more than 10 seconds to load.,Performance,Medium
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Memory leak in Upload,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Typo in Profile header,There is a spelling mistake in the header of the Profile page.,UI,Low
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Typo in Settings header,There is a spelling mistake in the header of the Dashboard page.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+App crashes when navigating to dashboard,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Image not displaying on Dashboard,The hero image on the Settings is broken.,UI,Low
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Unauthorized access to Login,I can access the Profile page without being logged in.,Security,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Unauthorized access to Login,I can access the Home page without being logged in.,Security,Critical
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Unauthorized access to Dashboard,I can access the Home page without being logged in.,Security,Critical
+Button not working on Settings page,"When I click the Navigation button on the Login page, nothing happens.",UI,High
+Unauthorized access to Settings,I can access the Profile page without being logged in.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+SQL injection vulnerability in /api/v1/orders,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+App crashes when navigating to dashboard,The application crashes immediately when I try to logging out.,Backend,Critical
+API returns 500 error on /api/v1/search,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Image not displaying on Dashboard,The hero image on the Profile is broken.,UI,Low
+Unauthorized access to Login,I can access the Settings page without being logged in.,Security,Critical
+Slow loading time on Dashboard,The Profile page takes more than 10 seconds to load.,Performance,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+App crashes when saving a file,The application crashes immediately when I try to saving a file.,Backend,Critical
+Unauthorized access to Login,I can access the Home page without being logged in.,Security,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Image not displaying on Settings,The hero image on the Dashboard is broken.,UI,Low
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Unauthorized access to Profile,I can access the Settings page without being logged in.,Security,Critical
+Button not working on Dashboard page,"When I click the Cancel button on the Home page, nothing happens.",UI,High
+API returns 500 error on /api/v1/users,Calling the /api/v1/users API results in a 500 Internal Server Error.,Backend,High
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Unauthorized access to Settings,I can access the Profile page without being logged in.,Security,Critical
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/orders endpoint.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Image not displaying on Profile,The hero image on the Login is broken.,UI,Low
+API returns 500 error on /api/v1/users,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/users endpoint.,Security,Critical
+Unauthorized access to Home,I can access the Login page without being logged in.,Security,Critical
+Button not working on Settings page,"When I click the Navigation button on the Dashboard page, nothing happens.",UI,High
+Image not displaying on Home,The hero image on the Settings is broken.,UI,Low
+App crashes when navigating to dashboard,The application crashes immediately when I try to logging out.,Backend,Critical
+Slow loading time on Login,The Home page takes more than 10 seconds to load.,Performance,Medium
+App crashes when updating profile,The application crashes immediately when I try to navigating to dashboard.,Backend,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+App crashes when logging out,The application crashes immediately when I try to logging out.,Backend,Critical
+API returns 500 error on /api/v1/auth,Calling the /api/v1/auth API results in a 500 Internal Server Error.,Backend,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Image not displaying on Home,The hero image on the Settings is broken.,UI,Low
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+API returns 500 error on /api/v1/users,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Typo in Login header,There is a spelling mistake in the header of the Settings page.,UI,Low
+Image not displaying on Dashboard,The hero image on the Settings is broken.,UI,Low
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Download,The Navigation seems to be consuming increasing amounts of memory over time.,Performance,High
+Unauthorized access to Login,I can access the Profile page without being logged in.,Security,Critical
+Typo in Home header,There is a spelling mistake in the header of the Login page.,UI,Low
+App crashes when updating profile,The application crashes immediately when I try to updating profile.,Backend,Critical
+Typo in Settings header,There is a spelling mistake in the header of the Login page.,UI,Low
+Image not displaying on Settings,The hero image on the Settings is broken.,UI,Low
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Unauthorized access to Settings,I can access the Dashboard page without being logged in.,Security,Critical
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Dashboard page,"When I click the Download button on the Login page, nothing happens.",UI,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+API returns 500 error on /api/v1/users,Calling the /api/v1/orders API results in a 500 Internal Server Error.,Backend,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+Image not displaying on Dashboard,The hero image on the Login is broken.,UI,Low
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+App crashes when updating profile,The application crashes immediately when I try to saving a file.,Backend,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Typo in Profile header,There is a spelling mistake in the header of the Profile page.,UI,Low
+Typo in Profile header,There is a spelling mistake in the header of the Login page.,UI,Low
+Memory leak in Cancel,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Slow loading time on Settings,The Profile page takes more than 10 seconds to load.,Performance,Medium
+App crashes when logging out,The application crashes immediately when I try to updating profile.,Backend,Critical
+SQL injection vulnerability in /api/v1/search,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Unauthorized access to Dashboard,I can access the Home page without being logged in.,Security,Critical
+Memory leak in Navigation,The Upload seems to be consuming increasing amounts of memory over time.,Performance,High
+Unauthorized access to Profile,I can access the Login page without being logged in.,Security,Critical
+Memory leak in Navigation,The Download seems to be consuming increasing amounts of memory over time.,Performance,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+API returns 500 error on /api/v1/orders,Calling the /api/v1/search API results in a 500 Internal Server Error.,Backend,High
+Button not working on Profile page,"When I click the Download button on the Settings page, nothing happens.",UI,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Typo in Settings header,There is a spelling mistake in the header of the Login page.,UI,Low
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+SQL injection vulnerability in /api/v1/auth,I found a potential SQL injection vulnerability in the /api/v1/auth endpoint.,Security,Critical
+Unauthorized access to Login,I can access the Profile page without being logged in.,Security,Critical
+Unauthorized access to Settings,I can access the Profile page without being logged in.,Security,Critical
+Button not working on Dashboard page,"When I click the Navigation button on the Dashboard page, nothing happens.",UI,High
+SQL injection vulnerability in /api/v1/users,I found a potential SQL injection vulnerability in the /api/v1/search endpoint.,Security,Critical
+App crashes when saving a file,The application crashes immediately when I try to saving a file.,Backend,Critical
+Unauthorized access to Dashboard,I can access the Profile page without being logged in.,Security,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Memory leak in Cancel,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+App crashes when updating profile,The application crashes immediately when I try to logging out.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Button not working on Profile page,"When I click the Submit button on the Profile page, nothing happens.",UI,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Settings page,"When I click the Cancel button on the Home page, nothing happens.",UI,High
+Image not displaying on Profile,The hero image on the Home is broken.,UI,Low
+Memory leak in Upload,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Typo in Login header,There is a spelling mistake in the header of the Home page.,UI,Low
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Login fails with correct credentials,I cannot log in even though I am using the correct username and password.,Backend,Critical
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Memory leak in Submit,The Cancel seems to be consuming increasing amounts of memory over time.,Performance,High
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
+Mobile view alignment issue,The menu is misaligned on mobile devices.,UI,Medium
+Memory leak in Cancel,The Submit seems to be consuming increasing amounts of memory over time.,Performance,High
+Data not saving to database,"When I submit the form, the data is not being persisted to the database.",Database,High
+Search results are irrelevant,The search functionality returns results that do not match the query.,Backend,Medium
+Button not working on Profile page,"When I click the Cancel button on the Login page, nothing happens.",UI,High
+Unauthorized access to Profile,I can access the Home page without being logged in.,Security,Critical
+Export to CSV fails,Clicking export results in an empty file.,Backend,Medium
+Database connection timeout,Intermittently getting connection timeouts when connecting to the DB.,Database,High
